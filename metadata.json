@@ -1,0 +1,6 @@
+{
+  "name": "NEXO AI",
+  "description": "Your World. Your Intelligence. All-in-one AI productivity and creativity platform powered by FEMITECH EMPIRE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
